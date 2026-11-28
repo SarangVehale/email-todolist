@@ -16,7 +16,7 @@ serde_json = { version = "1", features = ["float_roundtrip"] } # a time written 
 ureq = { version = "2", features = ["json"] }
 keyring = { version = "3", features = ["apple-native", "windows-native", "sync-secret-service"] }
 open = "5"   # opens a provider's page in the person's own browser (see webpage.rs)
-qrcode = { version = "0.14", default-features = false, features = ["svg"] }
+qrcode = { version = "0.15", default-features = false, features = ["svg"] }
 local-ip-address = "0.6"
 rand = "0.10"
 base64 = "0.22"
